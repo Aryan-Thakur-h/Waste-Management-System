@@ -2,7 +2,7 @@
 
 A modern **Waste Management System Frontend** built using **React + Vite**, designed to connect users with waste management companies. Users can send pickup requests, track statuses, and companies can manage and respond to those requests efficiently.
 
-🔗 **Live Demo:** https://wmss-eta.vercel.app/
+🔗 **Live Demo:** https://wmss-uta.vercel.app/
 
 ---
 
