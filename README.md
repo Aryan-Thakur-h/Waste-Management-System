@@ -137,7 +137,7 @@ Vercel automatically detects Vite configuration.
 B.E. CSE Student
 Frontend & MERN Developer
 
-🔗 GitHub: [https://github.com/uday246r](https://github.com/uday246r)
+🔗 GitHub: [https://github.com/uday246r](https://github.com/aryan-thakur-h)
 
 ---
 
